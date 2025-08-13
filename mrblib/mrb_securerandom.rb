@@ -27,7 +27,7 @@ class SecureRandom
     end
 
     def urlsafe_base64(n=nil, padding=false)
-      s = base64.gsub("+", "-").gsub("/", "_")
+      s = base64(n).gsub("+", "-").gsub("/", "_")
       s.gsub!("=", "") unless padding
       s
     end
